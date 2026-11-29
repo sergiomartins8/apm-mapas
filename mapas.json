@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T08:35:17+00:00",
+ "generated_at": "2026-11-29T09:22:15+00:00",
  "counts": {
   "buildings": 21,
   "units": 36,
@@ -162,7 +162,7 @@
     "items": [
      {
       "kind": "rental",
-      "label": "Barroka AQ",
+      "label": "Barroka",
       "badge": "1",
       "href": "#b1",
       "anchor": [
@@ -170,10 +170,10 @@
        119.1
       ],
       "rect": [
-       78.0,
-       96.1,
-       156.7,
-       113.1
+       48.5,
+       110.6,
+       111.3,
+       127.6
       ]
      },
      {
@@ -220,8 +220,10 @@
     {
      "key": "b1",
      "n": 1,
-     "name": "Barroka AQ",
-     "units": [],
+     "name": "Barroka",
+     "units": [
+      "Barroka AQ"
+     ],
      "address": "Rua António da Rocha Madail 40",
      "locality": "3800-351 Aveiro",
      "near": "A 90 m do Pingo Doce Aveiro - Ria",
@@ -258,7 +260,7 @@
      },
      {
       "kind": "rental",
-      "label": "Ria Laço F",
+      "label": "Ria Laço",
       "badge": "3",
       "href": "#b3",
       "anchor": [
@@ -266,9 +268,9 @@
        160.9
       ],
       "rect": [
-       58.9,
+       61.3,
        171.4,
-       131.5,
+       126.1,
        188.4
       ]
      },
@@ -290,7 +292,7 @@
      },
      {
       "kind": "rental",
-      "label": "Tomasias 23 A",
+      "label": "Tomasias",
       "badge": "5",
       "href": "#b5",
       "anchor": [
@@ -300,13 +302,13 @@
       "rect": [
        94.6,
        151.3,
-       184.7,
+       163.7,
        168.3
       ]
      },
      {
       "kind": "rental",
-      "label": "Ruela 96",
+      "label": "Ruela",
       "badge": "6",
       "href": "#b6",
       "anchor": [
@@ -314,15 +316,15 @@
        141.7
       ],
       "rect": [
-       146.1,
+       146.6,
        125.3,
-       212.0,
+       199.5,
        142.3
       ]
      },
      {
       "kind": "rental",
-      "label": "Gran Ria E",
+      "label": "Gran Ria",
       "badge": "7",
       "href": "#b7",
       "anchor": [
@@ -330,9 +332,9 @@
        115.6
       ],
       "rect": [
-       47.5,
+       55.2,
        93.9,
-       120.8,
+       120.5,
        110.9
       ]
      },
@@ -412,8 +414,10 @@
     {
      "key": "b3",
      "n": 3,
-     "name": "Ria Laço F",
-     "units": [],
+     "name": "Ria Laço",
+     "units": [
+      "Ria Laço F"
+     ],
      "address": "Cais dos Botirões 33",
      "locality": "3800-350 Aveiro",
      "near": "A 200 m do Mercado do Peixe",
@@ -441,8 +445,10 @@
     {
      "key": "b5",
      "n": 5,
-     "name": "Tomasias 23 A",
-     "units": [],
+     "name": "Tomasias",
+     "units": [
+      "Tomasias 23 A"
+     ],
      "address": "Rua das Tomásias 23",
      "locality": "3800-103 Aveiro",
      "near": "A 200 m do Mercado do Peixe",
@@ -453,8 +459,10 @@
     {
      "key": "b6",
      "n": 6,
-     "name": "Ruela 96",
-     "units": [],
+     "name": "Ruela",
+     "units": [
+      "Ruela 96"
+     ],
      "address": "Rua Doutor António Christo 96",
      "locality": "3800-257 Aveiro",
      "near": "A 250 m do Mercado do Peixe",
@@ -465,8 +473,10 @@
     {
      "key": "b7",
      "n": 7,
-     "name": "Gran Ria E",
-     "units": [],
+     "name": "Gran Ria",
+     "units": [
+      "Gran Ria E"
+     ],
      "address": "Rua de São Roque 13",
      "locality": "3800-257 Aveiro",
      "near": "A 350 m do Mercado do Peixe",
@@ -676,7 +686,9 @@
      "key": "b10",
      "n": 10,
      "name": "Historia",
-     "units": [],
+     "units": [
+      "Historia"
+     ],
      "address": "Rua de Coimbra 17",
      "locality": "3810-086 Aveiro",
      "near": "A 70 m da Rotunda Lourenço Peixinho",
@@ -712,7 +724,7 @@
     "items": [
      {
       "kind": "rental",
-      "label": "White 405",
+      "label": "White",
       "badge": "12",
       "href": "#b12",
       "anchor": [
@@ -720,15 +732,15 @@
        149.9
       ],
       "rect": [
-       24.9,
-       171.4,
-       98.6,
-       188.4
+       23.7,
+       141.4,
+       78.6,
+       158.4
       ]
      },
      {
       "kind": "rental",
-      "label": "NB Life V",
+      "label": "NB Life",
       "badge": "13",
       "href": "#b13",
       "anchor": [
@@ -736,10 +748,10 @@
        113.9
       ],
       "rect": [
-       39.1,
-       105.4,
-       107.3,
-       122.4
+       104.9,
+       73.5,
+       164.5,
+       90.5
       ]
      },
      {
@@ -752,15 +764,15 @@
        142.0
       ],
       "rect": [
-       49.7,
-       125.6,
-       105.4,
-       142.6
+       86.5,
+       148.0,
+       142.3,
+       165.0
       ]
      },
      {
       "kind": "rental",
-      "label": "Square B",
+      "label": "Square",
       "badge": "15",
       "href": "#b15",
       "anchor": [
@@ -768,15 +780,15 @@
        138.5
       ],
       "rect": [
-       53.6,
-       81.5,
-       121.4,
-       98.5
+       43.9,
+       119.9,
+       102.9,
+       136.9
       ]
      },
      {
       "kind": "rental",
-      "label": "Blanc 7 2.3",
+      "label": "Blanc 7",
       "badge": "16",
       "href": "#b16",
       "anchor": [
@@ -784,10 +796,10 @@
        142.6
       ],
       "rect": [
-       154.7,
-       102.2,
-       229.3,
-       119.2
+       30.2,
+       97.9,
+       90.6,
+       114.9
       ]
      },
      {
@@ -800,15 +812,15 @@
        155.4
       ],
       "rect": [
-       158.5,
-       171.4,
-       222.5,
-       188.4
+       156.2,
+       165.8,
+       220.2,
+       182.8
       ]
      },
      {
       "kind": "rental",
-      "label": "Blanc 28 2.10",
+      "label": "Blanc 28",
       "badge": "18",
       "href": "#b18",
       "anchor": [
@@ -816,10 +828,10 @@
        150.6
       ],
       "rect": [
-       81.1,
-       149.9,
-       165.1,
-       166.9
+       159.6,
+       117.6,
+       225.3,
+       134.6
       ]
      },
      {
@@ -832,10 +844,10 @@
        125.4
       ],
       "rect": [
-       146.9,
-       77.6,
-       197.3,
-       94.6
+       124.2,
+       96.4,
+       174.6,
+       113.4
       ]
      },
      {
@@ -848,10 +860,10 @@
        166.1
       ],
       "rect": [
-       9.0,
-       217.2,
-       84.7,
-       234.2
+       12.6,
+       176.3,
+       88.2,
+       193.3
       ]
      }
     ],
@@ -882,8 +894,10 @@
     {
      "key": "b12",
      "n": 12,
-     "name": "White 405",
-     "units": [],
+     "name": "White",
+     "units": [
+      "White 405"
+     ],
      "address": "Avenida Doutor Lourenço Peixinho 48",
      "locality": "3800-159 Aveiro",
      "near": "A 100 m do Fórum Aveiro",
@@ -894,8 +908,10 @@
     {
      "key": "b13",
      "n": 13,
-     "name": "NB Life V",
-     "units": [],
+     "name": "NB Life",
+     "units": [
+      "NB Life V"
+     ],
      "address": "Rua Luís Gomes de Carvalho, 13",
      "locality": "3800-211 Aveiro",
      "near": "A 250 m da Estação de comboios",
@@ -925,8 +941,10 @@
     {
      "key": "b15",
      "n": 15,
-     "name": "Square B",
-     "units": [],
+     "name": "Square",
+     "units": [
+      "Square B"
+     ],
      "address": "Travessa da Rua Comandante Rocha e Cunha 15, 0 B",
      "locality": "3800-134 Aveiro",
      "near": "A 250 m da Estação de comboios",
@@ -937,8 +955,10 @@
     {
      "key": "b16",
      "n": 16,
-     "name": "Blanc 7 2.3",
-     "units": [],
+     "name": "Blanc 7",
+     "units": [
+      "Blanc 7 2.3"
+     ],
      "address": "0.7 A Rua Zé Augusto 7",
      "locality": "3800-111 Aveiro",
      "near": "A 150 m da Estação de comboios",
@@ -965,8 +985,10 @@
     {
      "key": "b18",
      "n": 18,
-     "name": "Blanc 28 2.10",
-     "units": [],
+     "name": "Blanc 28",
+     "units": [
+      "Blanc 28 2.10"
+     ],
      "address": "Rua General José Domingues Peres 28",
      "locality": "3800-404 Aveiro",
      "near": "A 250 m da Estação de comboios",
@@ -987,7 +1009,7 @@
     "items": [
      {
       "kind": "rental",
-      "label": "DOCA 2 A 0.6",
+      "label": "DOCA 2",
       "badge": "19",
       "href": "#b19",
       "anchor": [
@@ -995,7 +1017,7 @@
        64.6
       ],
       "rect": [
-       97.6,
+       121.8,
        56.1,
        183.7,
        73.1
@@ -1003,7 +1025,7 @@
      },
      {
       "kind": "rental",
-      "label": "DOCA 1 A 1.2",
+      "label": "DOCA 1",
       "badge": "20",
       "href": "#b20",
       "anchor": [
@@ -1011,9 +1033,9 @@
        59.8
       ],
       "rect": [
-       121.7,
+       139.9,
        32.6,
-       203.2,
+       200.1,
        49.6
       ]
      },
@@ -1027,9 +1049,9 @@
        49.7
       ],
       "rect": [
-       9.1,
+       59.2,
        41.2,
-       47.2,
+       97.3,
        58.2
       ]
      },
@@ -1077,8 +1099,10 @@
     {
      "key": "b19",
      "n": 19,
-     "name": "DOCA 2 A 0.6",
-     "units": [],
+     "name": "DOCA 2",
+     "units": [
+      "DOCA 2 A 0.6"
+     ],
      "address": "Rua Engenheiro Paulo Benjamim Cabral 2",
      "locality": "3830-751 Gafanha da Nazaré",
      "near": "A 700 m do Farol da Barra",
@@ -1089,8 +1113,10 @@
     {
      "key": "b20",
      "n": 20,
-     "name": "DOCA 1 A 1.2",
-     "units": [],
+     "name": "DOCA 1",
+     "units": [
+      "DOCA 1 A 1.2"
+     ],
      "address": "Rua Engenheiro Paulo Benjamim Cabral 1",
      "locality": "3830-751 Gafanha da Nazaré",
      "near": "A 750 m do Farol da Barra",
@@ -1111,7 +1137,7 @@
     "items": [
      {
       "kind": "rental",
-      "label": "Vela Marina FF",
+      "label": "Vela Marina 270",
       "badge": "21",
       "href": "#b21",
       "anchor": [
@@ -1119,7 +1145,7 @@
        101.2
       ],
       "rect": [
-       59.5,
+       54.5,
        92.7,
        152.4,
        109.7
@@ -1169,8 +1195,10 @@
     {
      "key": "b21",
      "n": 21,
-     "name": "Vela Marina FF",
-     "units": [],
+     "name": "Vela Marina 270",
+     "units": [
+      "Vela Marina FF"
+     ],
      "address": "Avenida José Estevão 62",
      "locality": "3830-456 Gafanha da Encarnação",
      "near": "A 350 m da Praia da Costa Nova",
