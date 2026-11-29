@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-28T10:12:31+00:00",
+ "generated_at": "2026-11-29T08:35:17+00:00",
  "counts": {
-  "buildings": 22,
+  "buildings": 21,
   "units": 36,
-  "zones": 6
+  "zones": 7
  },
  "card_map": [
   220,
@@ -12,120 +12,136 @@
  "overview": {
   "image": "img/geral.jpg",
   "width": 242,
-  "height": 210,
+  "height": 170,
   "items": [
+   {
+    "kind": "zone",
+    "label": "Barrocas",
+    "badge": null,
+    "href": "#zona-0",
+    "anchor": [
+     211.7,
+     52.7
+    ],
+    "rect": [
+     156.5,
+     29.7,
+     211.2,
+     46.7
+    ]
+   },
    {
     "kind": "zone",
     "label": "Centro histórico",
     "badge": null,
-    "href": "#zona-0",
+    "href": "#zona-1",
     "anchor": [
-     197.9,
-     76.9
+     197.4,
+     61.0
     ],
     "rect": [
-     98.2,
-     78.5,
-     184.6,
-     95.5
+     62.5,
+     27.8,
+     148.9,
+     44.8
     ]
    },
    {
     "kind": "zone",
     "label": "Alboi",
     "badge": null,
-    "href": "#zona-1",
+    "href": "#zona-2",
     "anchor": [
-     192.5,
-     87.9
+     192.0,
+     72.1
     ],
     "rect": [
-     141.2,
-     103.8,
-     179.8,
-     120.8
+     143.7,
+     55.7,
+     182.3,
+     72.7
     ]
    },
    {
     "kind": "zone",
     "label": "Teatro",
     "badge": null,
-    "href": "#zona-2",
+    "href": "#zona-3",
     "anchor": [
-     201.7,
-     89.0
+     201.1,
+     73.2
     ],
     "rect": [
-     192.6,
-     99.5,
-     236.8,
-     116.5
+     70.9,
+     64.7,
+     115.1,
+     81.7
     ]
    },
    {
     "kind": "zone",
     "label": "Avenida e Estação",
     "badge": null,
-    "href": "#zona-3",
+    "href": "#zona-4",
     "anchor": [
-     219.7,
-     80.6
+     220.3,
+     66.5
     ],
     "rect": [
-     124.9,
-     53.4,
-     221.1,
-     70.4
+     119.7,
+     82.4,
+     216.0,
+     99.4
     ]
    },
    {
     "kind": "zone",
     "label": "Barra",
     "badge": null,
-    "href": "#zona-4",
+    "href": "#zona-5",
     "anchor": [
-     40.6,
-     82.7
+     40.1,
+     66.8
     ],
     "rect": [
-     46.6,
-     74.2,
-     86.5,
-     91.2
+     20.1,
+     72.8,
+     60.0,
+     89.8
     ]
    },
    {
     "kind": "zone",
     "label": "Costa Nova",
     "badge": null,
-    "href": "#zona-5",
+    "href": "#zona-6",
     "anchor": [
-     22.3,
-     133.1
+     21.7,
+     117.3
     ],
     "rect": [
-     28.3,
-     124.6,
-     93.8,
-     141.6
+     27.7,
+     108.8,
+     93.2,
+     125.8
     ]
    }
   ],
   "scale": {
    "box": [
     7,
-    186,
+    146,
     89.8,
-    203
+    163
    ],
    "bar": 44.0,
    "text": "2 km"
   },
   "attribution": [
    126.6,
-   192,
+   152,
    235,
-   203
+   163
   ],
   "north": [
    215,
@@ -137,18 +153,98 @@
  "zones": [
   {
    "key": "zona-0",
+   "title": "Aveiro · Barrocas",
+   "sub": "1 edifício · 1 unidade",
+   "map": {
+    "image": "img/zona-0.jpg",
+    "width": 242,
+    "height": 250,
+    "items": [
+     {
+      "kind": "rental",
+      "label": "Barroka AQ",
+      "badge": "1",
+      "href": "#b1",
+      "anchor": [
+       117.3,
+       119.1
+      ],
+      "rect": [
+       78.0,
+       96.1,
+       156.7,
+       113.1
+      ]
+     },
+     {
+      "kind": "ref",
+      "label": "Pingo Doce Ria",
+      "badge": null,
+      "href": null,
+      "anchor": [
+       124.7,
+       130.9
+      ],
+      "rect": [
+       130.7,
+       122.4,
+       213.8,
+       139.4
+      ]
+     }
+    ],
+    "scale": {
+     "box": [
+      7,
+      226,
+      126.4,
+      243
+     ],
+     "bar": 75.6,
+     "text": "500 m"
+    },
+    "attribution": [
+     126.6,
+     232,
+     235,
+     243
+    ],
+    "north": [
+     215,
+     7,
+     235,
+     34
+    ]
+   },
+   "buildings": [
+    {
+     "key": "b1",
+     "n": 1,
+     "name": "Barroka AQ",
+     "units": [],
+     "address": "Rua António da Rocha Madail 40",
+     "locality": "3800-351 Aveiro",
+     "near": "A 90 m do Pingo Doce Aveiro - Ria",
+     "maps_url": "https://www.google.com/maps/search/?api=1&query=40.648015,-8.647121",
+     "route_url": "https://www.google.com/maps/dir/?api=1&destination=40.648015,-8.647121&travelmode=driving",
+     "image": "img/b1.jpg"
+    }
+   ]
+  },
+  {
+   "key": "zona-1",
    "title": "Aveiro · Centro histórico",
    "sub": "7 edifícios · 13 unidades",
    "map": {
-    "image": "img/zona-0.jpg",
+    "image": "img/zona-1.jpg",
     "width": 242,
     "height": 320,
     "items": [
      {
       "kind": "rental",
       "label": "Beira Ria",
-      "badge": "1",
-      "href": "#b1",
+      "badge": "2",
+      "href": "#b2",
       "anchor": [
        76.7,
        164.5
@@ -163,8 +259,8 @@
      {
       "kind": "rental",
       "label": "Ria Laço F",
-      "badge": "2",
-      "href": "#b2",
+      "badge": "3",
+      "href": "#b3",
       "anchor": [
        76.7,
        160.9
@@ -179,8 +275,8 @@
      {
       "kind": "rental",
       "label": "Canal",
-      "badge": "3",
-      "href": "#b3",
+      "badge": "4",
+      "href": "#b4",
       "anchor": [
        84.3,
        152.2
@@ -195,8 +291,8 @@
      {
       "kind": "rental",
       "label": "Tomasias 23 A",
-      "badge": "4",
-      "href": "#b4",
+      "badge": "5",
+      "href": "#b5",
       "anchor": [
        88.6,
        159.8
@@ -211,8 +307,8 @@
      {
       "kind": "rental",
       "label": "Ruela 96",
-      "badge": "5",
-      "href": "#b5",
+      "badge": "6",
+      "href": "#b6",
       "anchor": [
        137.5,
        141.7
@@ -227,8 +323,8 @@
      {
       "kind": "rental",
       "label": "Gran Ria E",
-      "badge": "6",
-      "href": "#b6",
+      "badge": "7",
+      "href": "#b7",
       "anchor": [
        142.1,
        115.6
@@ -243,8 +339,8 @@
      {
       "kind": "rental",
       "label": "GreenView",
-      "badge": "7",
-      "href": "#b7",
+      "badge": "8",
+      "href": "#b8",
       "anchor": [
        165.3,
        101.4
@@ -298,8 +394,8 @@
    },
    "buildings": [
     {
-     "key": "b1",
-     "n": 1,
+     "key": "b2",
+     "n": 2,
      "name": "Beira Ria",
      "units": [
       "Beira Ria 1",
@@ -311,11 +407,11 @@
      "near": "A 200 m do Mercado do Peixe",
      "maps_url": "https://www.google.com/maps/search/?api=1&query=40.644001,-8.656059",
      "route_url": "https://www.google.com/maps/dir/?api=1&destination=40.644001,-8.656059&travelmode=driving",
-     "image": "img/b1.jpg"
+     "image": "img/b2.jpg"
     },
     {
-     "key": "b2",
-     "n": 2,
+     "key": "b3",
+     "n": 3,
      "name": "Ria Laço F",
      "units": [],
      "address": "Cais dos Botirões 33",
@@ -323,11 +419,11 @@
      "near": "A 200 m do Mercado do Peixe",
      "maps_url": "https://www.google.com/maps/search/?api=1&query=40.644103,-8.656057",
      "route_url": "https://www.google.com/maps/dir/?api=1&destination=40.644103,-8.656057&travelmode=driving",
-     "image": "img/b2.jpg"
+     "image": "img/b3.jpg"
     },
     {
-     "key": "b3",
-     "n": 3,
+     "key": "b4",
+     "n": 4,
      "name": "Canal",
      "units": [
       "Canal G",
@@ -340,11 +436,11 @@
      "near": "A 200 m do Mercado do Peixe",
      "maps_url": "https://www.google.com/maps/search/?api=1&query=40.644348,-8.655773",
      "route_url": "https://www.google.com/maps/dir/?api=1&destination=40.644348,-8.655773&travelmode=driving",
-     "image": "img/b3.jpg"
+     "image": "img/b4.jpg"
     },
     {
-     "key": "b4",
-     "n": 4,
+     "key": "b5",
+     "n": 5,
      "name": "Tomasias 23 A",
      "units": [],
      "address": "Rua das Tomásias 23",
@@ -352,11 +448,11 @@
      "near": "A 200 m do Mercado do Peixe",
      "maps_url": "https://www.google.com/maps/search/?api=1&query=40.644136,-8.655614",
      "route_url": "https://www.google.com/maps/dir/?api=1&destination=40.644136,-8.655614&travelmode=driving",
-     "image": "img/b4.jpg"
+     "image": "img/b5.jpg"
     },
     {
-     "key": "b5",
-     "n": 5,
+     "key": "b6",
+     "n": 6,
      "name": "Ruela 96",
      "units": [],
      "address": "Rua Doutor António Christo 96",
@@ -364,11 +460,11 @@
      "near": "A 250 m do Mercado do Peixe",
      "maps_url": "https://www.google.com/maps/search/?api=1&query=40.644646,-8.653796",
      "route_url": "https://www.google.com/maps/dir/?api=1&destination=40.644646,-8.653796&travelmode=driving",
-     "image": "img/b5.jpg"
+     "image": "img/b6.jpg"
     },
     {
-     "key": "b6",
-     "n": 6,
+     "key": "b7",
+     "n": 7,
      "name": "Gran Ria E",
      "units": [],
      "address": "Rua de São Roque 13",
@@ -376,11 +472,11 @@
      "near": "A 350 m do Mercado do Peixe",
      "maps_url": "https://www.google.com/maps/search/?api=1&query=40.645380,-8.653627",
      "route_url": "https://www.google.com/maps/dir/?api=1&destination=40.645380,-8.653627&travelmode=driving",
-     "image": "img/b6.jpg"
+     "image": "img/b7.jpg"
     },
     {
-     "key": "b7",
-     "n": 7,
+     "key": "b8",
+     "n": 8,
      "name": "GreenView",
      "units": [
       "GreenView D",
@@ -391,49 +487,33 @@
      "near": "A 450 m do Mercado do Peixe",
      "maps_url": "https://www.google.com/maps/search/?api=1&query=40.645782,-8.652762",
      "route_url": "https://www.google.com/maps/dir/?api=1&destination=40.645782,-8.652762&travelmode=driving",
-     "image": "img/b7.jpg"
+     "image": "img/b8.jpg"
     }
    ]
   },
   {
-   "key": "zona-1",
+   "key": "zona-2",
    "title": "Aveiro · Alboi",
-   "sub": "2 edifícios · 2 unidades",
+   "sub": "1 edifício · 2 unidades",
    "map": {
-    "image": "img/zona-1.jpg",
+    "image": "img/zona-2.jpg",
     "width": 242,
     "height": 250,
     "items": [
      {
       "kind": "rental",
-      "label": "Cais do Sal E",
-      "badge": "8",
-      "href": "#b8",
-      "anchor": [
-       85.9,
-       170.6
-      ],
-      "rect": [
-       44.3,
-       176.6,
-       127.5,
-       193.6
-      ]
-     },
-     {
-      "kind": "rental",
-      "label": "Cais do Sal J",
+      "label": "Cais do Sal",
       "badge": "9",
       "href": "#b9",
       "anchor": [
-       86.6,
-       170.2
+       86.1,
+       170.5
       ],
       "rect": [
-       45.6,
-       147.2,
-       127.5,
-       164.2
+       92.1,
+       162.0,
+       167.1,
+       179.0
       ]
      },
      {
@@ -442,14 +522,14 @@
       "badge": null,
       "href": null,
       "anchor": [
-       156.1,
-       79.4
+       155.9,
+       79.5
       ],
       "rect": [
-       55.6,
-       70.9,
-       150.1,
-       87.9
+       55.5,
+       71.0,
+       149.9,
+       88.0
       ]
      }
     ],
@@ -478,37 +558,28 @@
    },
    "buildings": [
     {
-     "key": "b8",
-     "n": 8,
-     "name": "Cais do Sal E",
-     "units": [],
+     "key": "b9",
+     "n": 9,
+     "name": "Cais do Sal",
+     "units": [
+      "Cais do Sal E",
+      "Cais do Sal J"
+     ],
      "address": "Cais do Alboi 18",
      "locality": "3810-045 Aveiro",
      "near": "A 350 m do Mercado do Peixe",
-     "maps_url": "https://www.google.com/maps/search/?api=1&query=40.640107,-8.657738",
-     "route_url": "https://www.google.com/maps/dir/?api=1&destination=40.640107,-8.657738&travelmode=driving",
-     "image": "img/b8.jpg"
-    },
-    {
-     "key": "b9",
-     "n": 9,
-     "name": "Cais do Sal J",
-     "units": [],
-     "address": "Cais do Alboi 18",
-     "locality": "3810-164 Aveiro",
-     "near": "A 350 m do Mercado do Peixe",
-     "maps_url": "https://www.google.com/maps/search/?api=1&query=40.640118,-8.657715",
-     "route_url": "https://www.google.com/maps/dir/?api=1&destination=40.640118,-8.657715&travelmode=driving",
+     "maps_url": "https://www.google.com/maps/search/?api=1&query=40.640113,-8.657726",
+     "route_url": "https://www.google.com/maps/dir/?api=1&destination=40.640113,-8.657726&travelmode=driving",
      "image": "img/b9.jpg"
     }
    ]
   },
   {
-   "key": "zona-2",
+   "key": "zona-3",
    "title": "Aveiro · Teatro",
    "sub": "2 edifícios · 3 unidades",
    "map": {
-    "image": "img/zona-2.jpg",
+    "image": "img/zona-3.jpg",
     "width": 242,
     "height": 280,
     "items": [
@@ -631,11 +702,11 @@
    ]
   },
   {
-   "key": "zona-3",
+   "key": "zona-4",
    "title": "Aveiro · Avenida e Estação",
-   "sub": "8 edifícios · 15 unidades",
+   "sub": "7 edifícios · 14 unidades",
    "map": {
-    "image": "img/zona-3.jpg",
+    "image": "img/zona-4.jpg",
     "width": 242,
     "height": 280,
     "items": [
@@ -646,125 +717,109 @@
       "href": "#b12",
       "anchor": [
        11.7,
-       183.2
+       149.9
       ],
       "rect": [
-       15.7,
-       102.2,
-       89.4,
-       119.2
-      ]
-     },
-     {
-      "kind": "rental",
-      "label": "Barroka AQ",
-      "badge": "13",
-      "href": "#b13",
-      "anchor": [
-       64.9,
-       80.6
-      ],
-      "rect": [
-       70.9,
-       72.1,
-       149.6,
-       89.1
+       24.9,
+       171.4,
+       98.6,
+       188.4
       ]
      },
      {
       "kind": "rental",
       "label": "NB Life V",
-      "badge": "14",
-      "href": "#b14",
+      "badge": "13",
+      "href": "#b13",
       "anchor": [
        113.3,
-       147.3
+       113.9
       ],
       "rect": [
-       105.3,
-       99.5,
-       173.5,
-       116.5
+       39.1,
+       105.4,
+       107.3,
+       122.4
       ]
      },
      {
       "kind": "rental",
       "label": "iConik",
-      "badge": "15",
-      "href": "#b15",
+      "badge": "14",
+      "href": "#b14",
       "anchor": [
        114.4,
-       175.3
+       142.0
       ],
       "rect": [
-       52.7,
-       166.8,
-       108.4,
-       183.8
+       49.7,
+       125.6,
+       105.4,
+       142.6
       ]
      },
      {
       "kind": "rental",
       "label": "Square B",
-      "badge": "16",
-      "href": "#b16",
+      "badge": "15",
+      "href": "#b15",
       "anchor": [
        117.3,
-       171.9
+       138.5
       ],
       "rect": [
-       35.4,
-       133.3,
-       103.2,
-       150.3
+       53.6,
+       81.5,
+       121.4,
+       98.5
       ]
      },
      {
       "kind": "rental",
       "label": "Blanc 7 2.3",
-      "badge": "17",
-      "href": "#b17",
+      "badge": "16",
+      "href": "#b16",
       "anchor": [
-       167.7,
-       175.9
+       167.8,
+       142.6
       ],
       "rect": [
-       85.6,
-       191.8,
-       160.3,
-       208.8
+       154.7,
+       102.2,
+       229.3,
+       119.2
       ]
      },
      {
       "kind": "rental",
       "label": "Blanc 18",
-      "badge": "18",
-      "href": "#b18",
+      "badge": "17",
+      "href": "#b17",
       "anchor": [
        171.3,
-       188.7
+       155.4
       ],
       "rect": [
-       161.5,
-       148.4,
-       225.5,
-       165.4
+       158.5,
+       171.4,
+       222.5,
+       188.4
       ]
      },
      {
       "kind": "rental",
       "label": "Blanc 28 2.10",
-      "badge": "19",
-      "href": "#b19",
+      "badge": "18",
+      "href": "#b18",
       "anchor": [
        173.0,
-       183.9
+       150.6
       ],
       "rect": [
-       101.9,
-       214.7,
-       185.9,
-       231.7
+       81.1,
+       149.9,
+       165.1,
+       166.9
       ]
      },
      {
@@ -774,13 +829,13 @@
       "href": null,
       "anchor": [
        149.4,
-       158.7
+       125.4
       ],
       "rect": [
-       140.7,
-       125.7,
-       191.1,
-       142.7
+       146.9,
+       77.6,
+       197.3,
+       94.6
       ]
      },
      {
@@ -790,13 +845,13 @@
       "href": null,
       "anchor": [
        10.9,
-       199.4
+       166.1
       ],
       "rect": [
-       18.2,
-       215.3,
-       93.9,
-       232.3
+       9.0,
+       217.2,
+       84.7,
+       234.2
       ]
      }
     ],
@@ -839,18 +894,6 @@
     {
      "key": "b13",
      "n": 13,
-     "name": "Barroka AQ",
-     "units": [],
-     "address": "Rua António da Rocha Madail 40",
-     "locality": "3800-351 Aveiro",
-     "near": "A 750 m da Estação de comboios",
-     "maps_url": "https://www.google.com/maps/search/?api=1&query=40.648015,-8.647121",
-     "route_url": "https://www.google.com/maps/dir/?api=1&destination=40.648015,-8.647121&travelmode=driving",
-     "image": "img/b13.jpg"
-    },
-    {
-     "key": "b14",
-     "n": 14,
      "name": "NB Life V",
      "units": [],
      "address": "Rua Luís Gomes de Carvalho, 13",
@@ -858,11 +901,11 @@
      "near": "A 250 m da Estação de comboios",
      "maps_url": "https://www.google.com/maps/search/?api=1&query=40.644055,-8.643330",
      "route_url": "https://www.google.com/maps/dir/?api=1&destination=40.644055,-8.643330&travelmode=driving",
-     "image": "img/b14.jpg"
+     "image": "img/b13.jpg"
     },
     {
-     "key": "b15",
-     "n": 15,
+     "key": "b14",
+     "n": 14,
      "name": "iConik",
      "units": [
       "iConik 0.1",
@@ -877,11 +920,11 @@
      "near": "A 250 m da Estação de comboios",
      "maps_url": "https://www.google.com/maps/search/?api=1&query=40.642389,-8.643247",
      "route_url": "https://www.google.com/maps/dir/?api=1&destination=40.642389,-8.643247&travelmode=driving",
-     "image": "img/b15.jpg"
+     "image": "img/b14.jpg"
     },
     {
-     "key": "b16",
-     "n": 16,
+     "key": "b15",
+     "n": 15,
      "name": "Square B",
      "units": [],
      "address": "Travessa da Rua Comandante Rocha e Cunha 15, 0 B",
@@ -889,11 +932,11 @@
      "near": "A 250 m da Estação de comboios",
      "maps_url": "https://www.google.com/maps/search/?api=1&query=40.642594,-8.643021",
      "route_url": "https://www.google.com/maps/dir/?api=1&destination=40.642594,-8.643021&travelmode=driving",
-     "image": "img/b16.jpg"
+     "image": "img/b15.jpg"
     },
     {
-     "key": "b17",
-     "n": 17,
+     "key": "b16",
+     "n": 16,
      "name": "Blanc 7 2.3",
      "units": [],
      "address": "0.7 A Rua Zé Augusto 7",
@@ -901,11 +944,11 @@
      "near": "A 150 m da Estação de comboios",
      "maps_url": "https://www.google.com/maps/search/?api=1&query=40.642354,-8.639071",
      "route_url": "https://www.google.com/maps/dir/?api=1&destination=40.642354,-8.639071&travelmode=driving",
-     "image": "img/b17.jpg"
+     "image": "img/b16.jpg"
     },
     {
-     "key": "b18",
-     "n": 18,
+     "key": "b17",
+     "n": 17,
      "name": "Blanc 18",
      "units": [
       "Blanc 18 1.6 A",
@@ -917,11 +960,11 @@
      "near": "A 250 m da Estação de comboios",
      "maps_url": "https://www.google.com/maps/search/?api=1&query=40.641591,-8.638790",
      "route_url": "https://www.google.com/maps/dir/?api=1&destination=40.641591,-8.638790&travelmode=driving",
-     "image": "img/b18.jpg"
+     "image": "img/b17.jpg"
     },
     {
-     "key": "b19",
-     "n": 19,
+     "key": "b18",
+     "n": 18,
      "name": "Blanc 28 2.10",
      "units": [],
      "address": "Rua General José Domingues Peres 28",
@@ -929,24 +972,24 @@
      "near": "A 250 m da Estação de comboios",
      "maps_url": "https://www.google.com/maps/search/?api=1&query=40.641876,-8.638661",
      "route_url": "https://www.google.com/maps/dir/?api=1&destination=40.641876,-8.638661&travelmode=driving",
-     "image": "img/b19.jpg"
+     "image": "img/b18.jpg"
     }
    ]
   },
   {
-   "key": "zona-4",
+   "key": "zona-5",
    "title": "Barra",
    "sub": "2 edifícios · 2 unidades",
    "map": {
-    "image": "img/zona-4.jpg",
+    "image": "img/zona-5.jpg",
     "width": 242,
     "height": 250,
     "items": [
      {
       "kind": "rental",
       "label": "DOCA 2 A 0.6",
-      "badge": "20",
-      "href": "#b20",
+      "badge": "19",
+      "href": "#b19",
       "anchor": [
        189.7,
        64.6
@@ -961,8 +1004,8 @@
      {
       "kind": "rental",
       "label": "DOCA 1 A 1.2",
-      "badge": "21",
-      "href": "#b21",
+      "badge": "20",
+      "href": "#b20",
       "anchor": [
        204.0,
        59.8
@@ -1032,8 +1075,8 @@
    },
    "buildings": [
     {
-     "key": "b20",
-     "n": 20,
+     "key": "b19",
+     "n": 19,
      "name": "DOCA 2 A 0.6",
      "units": [],
      "address": "Rua Engenheiro Paulo Benjamim Cabral 2",
@@ -1041,11 +1084,11 @@
      "near": "A 700 m do Farol da Barra",
      "maps_url": "https://www.google.com/maps/search/?api=1&query=40.642162,-8.739868",
      "route_url": "https://www.google.com/maps/dir/?api=1&destination=40.642162,-8.739868&travelmode=driving",
-     "image": "img/b20.jpg"
+     "image": "img/b19.jpg"
     },
     {
-     "key": "b21",
-     "n": 21,
+     "key": "b20",
+     "n": 20,
      "name": "DOCA 1 A 1.2",
      "units": [],
      "address": "Rua Engenheiro Paulo Benjamim Cabral 1",
@@ -1053,24 +1096,24 @@
      "near": "A 750 m do Farol da Barra",
      "maps_url": "https://www.google.com/maps/search/?api=1&query=40.642376,-8.739030",
      "route_url": "https://www.google.com/maps/dir/?api=1&destination=40.642376,-8.739030&travelmode=driving",
-     "image": "img/b21.jpg"
+     "image": "img/b20.jpg"
     }
    ]
   },
   {
-   "key": "zona-5",
+   "key": "zona-6",
    "title": "Costa Nova",
    "sub": "1 edifício · 1 unidade",
    "map": {
-    "image": "img/zona-5.jpg",
+    "image": "img/zona-6.jpg",
     "width": 242,
     "height": 250,
     "items": [
      {
       "kind": "rental",
       "label": "Vela Marina FF",
-      "badge": "22",
-      "href": "#b22",
+      "badge": "21",
+      "href": "#b21",
       "anchor": [
        158.4,
        101.2
@@ -1124,8 +1167,8 @@
    },
    "buildings": [
     {
-     "key": "b22",
-     "n": 22,
+     "key": "b21",
+     "n": 21,
      "name": "Vela Marina FF",
      "units": [],
      "address": "Avenida José Estevão 62",
@@ -1133,7 +1176,7 @@
      "near": "A 350 m da Praia da Costa Nova",
      "maps_url": "https://www.google.com/maps/search/?api=1&query=40.621664,-8.749330",
      "route_url": "https://www.google.com/maps/dir/?api=1&destination=40.621664,-8.749330&travelmode=driving",
-     "image": "img/b22.jpg"
+     "image": "img/b21.jpg"
     }
    ]
   }
