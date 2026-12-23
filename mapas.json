@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T09:22:15+00:00",
+ "generated_at": "2026-12-23T16:00:33+00:00",
  "counts": {
   "buildings": 21,
   "units": 36,
@@ -772,7 +772,7 @@
      },
      {
       "kind": "rental",
-      "label": "Square",
+      "label": "Square B",
       "badge": "15",
       "href": "#b15",
       "anchor": [
@@ -780,9 +780,9 @@
        138.5
       ],
       "rect": [
-       43.9,
+       35.4,
        119.9,
-       102.9,
+       103.2,
        136.9
       ]
      },
@@ -941,7 +941,7 @@
     {
      "key": "b15",
      "n": 15,
-     "name": "Square",
+     "name": "Square B",
      "units": [
       "Square B"
      ],
