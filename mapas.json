@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-23T16:00:33+00:00",
+ "generated_at": "2026-12-24T17:21:01+00:00",
  "counts": {
-  "buildings": 21,
+  "buildings": 20,
   "units": 36,
   "zones": 7
  },
@@ -20,13 +20,13 @@
     "badge": null,
     "href": "#zona-0",
     "anchor": [
-     211.7,
+     211.6,
      52.7
     ],
     "rect": [
-     156.5,
+     156.4,
      29.7,
-     211.2,
+     211.1,
      46.7
     ]
    },
@@ -36,13 +36,13 @@
     "badge": null,
     "href": "#zona-1",
     "anchor": [
-     197.4,
+     197.3,
      61.0
     ],
     "rect": [
-     62.5,
+     62.4,
      27.8,
-     148.9,
+     148.8,
      44.8
     ]
    },
@@ -52,7 +52,7 @@
     "badge": null,
     "href": "#zona-2",
     "anchor": [
-     192.0,
+     191.9,
      72.1
     ],
     "rect": [
@@ -68,13 +68,13 @@
     "badge": null,
     "href": "#zona-3",
     "anchor": [
-     201.1,
+     201.0,
      73.2
     ],
     "rect": [
-     70.9,
+     70.8,
      64.7,
-     115.1,
+     115.0,
      81.7
     ]
    },
@@ -84,14 +84,14 @@
     "badge": null,
     "href": "#zona-4",
     "anchor": [
-     220.3,
-     66.5
+     220.4,
+     66.6
     ],
     "rect": [
-     119.7,
-     82.4,
-     216.0,
-     99.4
+     119.8,
+     82.5,
+     216.1,
+     99.5
     ]
    },
    {
@@ -100,11 +100,11 @@
     "badge": null,
     "href": "#zona-5",
     "anchor": [
-     40.1,
+     40.0,
      66.8
     ],
     "rect": [
-     20.1,
+     20.0,
      72.8,
      60.0,
      89.8
@@ -116,11 +116,11 @@
     "badge": null,
     "href": "#zona-6",
     "anchor": [
-     21.7,
+     21.6,
      117.3
     ],
     "rect": [
-     27.7,
+     27.6,
      108.8,
      93.2,
      125.8
@@ -236,7 +236,7 @@
   {
    "key": "zona-1",
    "title": "Aveiro · Centro histórico",
-   "sub": "7 edifícios · 13 unidades",
+   "sub": "7 edifícios · 14 unidades",
    "map": {
     "image": "img/zona-1.jpg",
     "width": 242,
@@ -248,14 +248,14 @@
       "badge": "2",
       "href": "#b2",
       "anchor": [
-       76.7,
-       164.5
+       76.6,
+       164.6
       ],
       "rect": [
-       6.7,
-       137.3,
-       73.8,
-       154.3
+       6.6,
+       137.4,
+       73.7,
+       154.4
       ]
      },
      {
@@ -264,14 +264,14 @@
       "badge": "3",
       "href": "#b3",
       "anchor": [
-       76.7,
-       160.9
+       76.6,
+       161.0
       ],
       "rect": [
-       61.3,
-       171.4,
-       126.1,
-       188.4
+       61.2,
+       171.5,
+       126.0,
+       188.5
       ]
      },
      {
@@ -280,14 +280,14 @@
       "badge": "4",
       "href": "#b4",
       "anchor": [
-       84.3,
-       152.2
+       84.2,
+       152.3
       ],
       "rect": [
-       58.0,
-       117.2,
-       110.7,
-       134.2
+       57.9,
+       117.3,
+       110.6,
+       134.3
       ]
      },
      {
@@ -296,13 +296,13 @@
       "badge": "5",
       "href": "#b5",
       "anchor": [
-       88.6,
+       88.5,
        159.8
       ],
       "rect": [
-       94.6,
+       94.5,
        151.3,
-       163.7,
+       163.6,
        168.3
       ]
      },
@@ -312,14 +312,14 @@
       "badge": "6",
       "href": "#b6",
       "anchor": [
-       137.5,
-       141.7
+       137.4,
+       141.8
       ],
       "rect": [
-       146.6,
-       125.3,
-       199.5,
-       142.3
+       146.5,
+       125.4,
+       199.4,
+       142.4
       ]
      },
      {
@@ -328,14 +328,14 @@
       "badge": "7",
       "href": "#b7",
       "anchor": [
-       142.1,
-       115.6
+       142.0,
+       115.7
       ],
       "rect": [
        55.2,
-       93.9,
-       120.5,
-       110.9
+       94.0,
+       120.4,
+       111.0
       ]
      },
      {
@@ -344,14 +344,14 @@
       "badge": "8",
       "href": "#b8",
       "anchor": [
-       165.3,
-       101.4
+       165.4,
+       101.3
       ],
       "rect": [
-       127.2,
-       78.4,
-       203.5,
-       95.4
+       127.3,
+       78.3,
+       203.6,
+       95.3
       ]
      },
      {
@@ -360,14 +360,14 @@
       "badge": null,
       "href": null,
       "anchor": [
-       96.2,
-       218.6
+       96.1,
+       218.7
       ],
       "rect": [
-       102.2,
-       210.1,
-       196.6,
-       227.1
+       102.1,
+       210.2,
+       196.5,
+       227.2
       ]
      }
     ],
@@ -490,13 +490,14 @@
      "name": "GreenView",
      "units": [
       "GreenView D",
+      "GreenView E",
       "GreenView F"
      ],
      "address": "Rua de São Roque 57",
      "locality": "3800-257 Aveiro",
      "near": "A 450 m do Mercado do Peixe",
-     "maps_url": "https://www.google.com/maps/search/?api=1&query=40.645782,-8.652762",
-     "route_url": "https://www.google.com/maps/dir/?api=1&destination=40.645782,-8.652762&travelmode=driving",
+     "maps_url": "https://www.google.com/maps/search/?api=1&query=40.645787,-8.652755",
+     "route_url": "https://www.google.com/maps/dir/?api=1&destination=40.645787,-8.652755&travelmode=driving",
      "image": "img/b8.jpg"
     }
    ]
@@ -716,7 +717,7 @@
   {
    "key": "zona-4",
    "title": "Aveiro · Avenida e Estação",
-   "sub": "7 edifícios · 14 unidades",
+   "sub": "6 edifícios · 13 unidades",
    "map": {
     "image": "img/zona-4.jpg",
     "width": 242,
@@ -732,10 +733,10 @@
        149.9
       ],
       "rect": [
-       23.7,
-       141.4,
-       78.6,
-       158.4
+       16.2,
+       81.8,
+       71.1,
+       98.8
       ]
      },
      {
@@ -748,10 +749,10 @@
        113.9
       ],
       "rect": [
-       104.9,
-       73.5,
-       164.5,
-       90.5
+       47.7,
+       105.4,
+       107.3,
+       122.4
       ]
      },
      {
@@ -764,65 +765,49 @@
        142.0
       ],
       "rect": [
-       86.5,
-       148.0,
-       142.3,
-       165.0
-      ]
-     },
-     {
-      "kind": "rental",
-      "label": "Square B",
-      "badge": "15",
-      "href": "#b15",
-      "anchor": [
-       117.3,
-       138.5
-      ],
-      "rect": [
-       35.4,
-       119.9,
-       103.2,
-       136.9
+       52.7,
+       133.5,
+       108.4,
+       150.5
       ]
      },
      {
       "kind": "rental",
       "label": "Blanc 7",
-      "badge": "16",
-      "href": "#b16",
+      "badge": "15",
+      "href": "#b15",
       "anchor": [
        167.8,
        142.6
       ],
       "rect": [
-       30.2,
-       97.9,
-       90.6,
-       114.9
+       69.0,
+       154.1,
+       129.4,
+       171.1
       ]
      },
      {
       "kind": "rental",
       "label": "Blanc 18",
-      "badge": "17",
-      "href": "#b17",
+      "badge": "16",
+      "href": "#b16",
       "anchor": [
        171.3,
        155.4
       ],
       "rect": [
-       156.2,
-       165.8,
-       220.2,
-       182.8
+       139.4,
+       161.4,
+       203.3,
+       178.4
       ]
      },
      {
       "kind": "rental",
       "label": "Blanc 28",
-      "badge": "18",
-      "href": "#b18",
+      "badge": "17",
+      "href": "#b17",
       "anchor": [
        173.0,
        150.6
@@ -941,20 +926,6 @@
     {
      "key": "b15",
      "n": 15,
-     "name": "Square B",
-     "units": [
-      "Square B"
-     ],
-     "address": "Travessa da Rua Comandante Rocha e Cunha 15, 0 B",
-     "locality": "3800-134 Aveiro",
-     "near": "A 250 m da Estação de comboios",
-     "maps_url": "https://www.google.com/maps/search/?api=1&query=40.642594,-8.643021",
-     "route_url": "https://www.google.com/maps/dir/?api=1&destination=40.642594,-8.643021&travelmode=driving",
-     "image": "img/b15.jpg"
-    },
-    {
-     "key": "b16",
-     "n": 16,
      "name": "Blanc 7",
      "units": [
       "Blanc 7 2.3"
@@ -964,11 +935,11 @@
      "near": "A 150 m da Estação de comboios",
      "maps_url": "https://www.google.com/maps/search/?api=1&query=40.642354,-8.639071",
      "route_url": "https://www.google.com/maps/dir/?api=1&destination=40.642354,-8.639071&travelmode=driving",
-     "image": "img/b16.jpg"
+     "image": "img/b15.jpg"
     },
     {
-     "key": "b17",
-     "n": 17,
+     "key": "b16",
+     "n": 16,
      "name": "Blanc 18",
      "units": [
       "Blanc 18 1.6 A",
@@ -980,11 +951,11 @@
      "near": "A 250 m da Estação de comboios",
      "maps_url": "https://www.google.com/maps/search/?api=1&query=40.641591,-8.638790",
      "route_url": "https://www.google.com/maps/dir/?api=1&destination=40.641591,-8.638790&travelmode=driving",
-     "image": "img/b17.jpg"
+     "image": "img/b16.jpg"
     },
     {
-     "key": "b18",
-     "n": 18,
+     "key": "b17",
+     "n": 17,
      "name": "Blanc 28",
      "units": [
       "Blanc 28 2.10"
@@ -994,7 +965,7 @@
      "near": "A 250 m da Estação de comboios",
      "maps_url": "https://www.google.com/maps/search/?api=1&query=40.641876,-8.638661",
      "route_url": "https://www.google.com/maps/dir/?api=1&destination=40.641876,-8.638661&travelmode=driving",
-     "image": "img/b18.jpg"
+     "image": "img/b17.jpg"
     }
    ]
   },
@@ -1010,8 +981,8 @@
      {
       "kind": "rental",
       "label": "DOCA 2",
-      "badge": "19",
-      "href": "#b19",
+      "badge": "18",
+      "href": "#b18",
       "anchor": [
        189.7,
        64.6
@@ -1026,8 +997,8 @@
      {
       "kind": "rental",
       "label": "DOCA 1",
-      "badge": "20",
-      "href": "#b20",
+      "badge": "19",
+      "href": "#b19",
       "anchor": [
        204.0,
        59.8
@@ -1097,8 +1068,8 @@
    },
    "buildings": [
     {
-     "key": "b19",
-     "n": 19,
+     "key": "b18",
+     "n": 18,
      "name": "DOCA 2",
      "units": [
       "DOCA 2 A 0.6"
@@ -1108,11 +1079,11 @@
      "near": "A 700 m do Farol da Barra",
      "maps_url": "https://www.google.com/maps/search/?api=1&query=40.642162,-8.739868",
      "route_url": "https://www.google.com/maps/dir/?api=1&destination=40.642162,-8.739868&travelmode=driving",
-     "image": "img/b19.jpg"
+     "image": "img/b18.jpg"
     },
     {
-     "key": "b20",
-     "n": 20,
+     "key": "b19",
+     "n": 19,
      "name": "DOCA 1",
      "units": [
       "DOCA 1 A 1.2"
@@ -1122,7 +1093,7 @@
      "near": "A 750 m do Farol da Barra",
      "maps_url": "https://www.google.com/maps/search/?api=1&query=40.642376,-8.739030",
      "route_url": "https://www.google.com/maps/dir/?api=1&destination=40.642376,-8.739030&travelmode=driving",
-     "image": "img/b20.jpg"
+     "image": "img/b19.jpg"
     }
    ]
   },
@@ -1138,8 +1109,8 @@
      {
       "kind": "rental",
       "label": "Vela Marina 270",
-      "badge": "21",
-      "href": "#b21",
+      "badge": "20",
+      "href": "#b20",
       "anchor": [
        158.4,
        101.2
@@ -1193,8 +1164,8 @@
    },
    "buildings": [
     {
-     "key": "b21",
-     "n": 21,
+     "key": "b20",
+     "n": 20,
      "name": "Vela Marina 270",
      "units": [
       "Vela Marina FF"
@@ -1204,7 +1175,7 @@
      "near": "A 350 m da Praia da Costa Nova",
      "maps_url": "https://www.google.com/maps/search/?api=1&query=40.621664,-8.749330",
      "route_url": "https://www.google.com/maps/dir/?api=1&destination=40.621664,-8.749330&travelmode=driving",
-     "image": "img/b21.jpg"
+     "image": "img/b20.jpg"
     }
    ]
   }
